@@ -225,7 +225,7 @@ else if(t.dataset.nx){const o=orders.find(x=>x.id==t.dataset.nx);if(o){o.s++;pus
 else return;save();renderVen()};
 $("vbody").onchange=e=>{const k=e.target.dataset.ck;if(!k)return;load();const[id,j]=k.split(":");const o=orders.find(x=>x.id==id);if(o){o.ck[+j]=e.target.checked;pushOrder(o)}save();renderVen()};
 /* ====== PEGA AQUÍ LA URL DE TU BASE DE DATOS FIREBASE ====== */
-const DB_URL="PEGA_AQUI_TU_URL";   /* ejemplo: https://pizza-raul-default-rtdb.firebaseio.com */
+const DB_URL="https://pizza-aef3d-default-rtdb.firebaseio.com";
 /* =========================================================== */
 const BASE=(new URLSearchParams(location.search).get("db")||DB_URL).replace(/\/+$/,"");
 const DB=/^https:\/\//.test(BASE);
